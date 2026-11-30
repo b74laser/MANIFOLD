@@ -1190398,5 +1190398,12 @@
       "needle_angle_deg": -164.981,
       "reading": 7.636
     }
+  },
+  "2026-11-30": {
+    "00:00:01": {
+      "confidence": 1.43782,
+      "needle_angle_deg": 152.162,
+      "reading": 40.766
+    }
   }
 }
