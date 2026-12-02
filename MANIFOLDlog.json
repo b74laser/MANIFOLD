@@ -1235623,6 +1235623,11 @@
       "confidence": 1.04961,
       "needle_angle_deg": 37.891,
       "reading": 108.394
+    },
+    "14:29:00": {
+      "confidence": 0.96429,
+      "needle_angle_deg": 142.074,
+      "reading": 44.969
     }
   }
 }
