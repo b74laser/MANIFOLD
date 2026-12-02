@@ -1221541,6 +1221541,1041 @@
       "confidence": 0.98077,
       "needle_angle_deg": 37.797,
       "reading": 108.446
+    },
+    "19:13:44": {
+      "confidence": 0.9898,
+      "needle_angle_deg": -137.968,
+      "reading": 0.0
+    },
+    "19:14:02": {
+      "confidence": 0.7707,
+      "needle_angle_deg": -32.829,
+      "reading": 153.32
+    },
+    "19:14:20": {
+      "confidence": 1.36032,
+      "needle_angle_deg": 0.266,
+      "reading": 131.953
+    },
+    "19:14:37": {
+      "confidence": 1.13199,
+      "needle_angle_deg": -54.532,
+      "reading": 161.0
+    },
+    "19:14:55": {
+      "confidence": 4.30555,
+      "needle_angle_deg": -171.029,
+      "reading": 11.353
+    },
+    "19:15:12": {
+      "confidence": 1.18313,
+      "needle_angle_deg": -173.932,
+      "reading": 13.288
+    },
+    "19:15:30": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "19:15:47": {
+      "confidence": 0.88042,
+      "needle_angle_deg": 5.32,
+      "reading": 128.453
+    },
+    "19:16:05": {
+      "confidence": 0.81975,
+      "needle_angle_deg": -172.165,
+      "reading": 12.11
+    },
+    "19:16:22": {
+      "confidence": 0.72013,
+      "needle_angle_deg": 178.905,
+      "reading": 18.063
+    },
+    "19:16:40": {
+      "confidence": 3.31145,
+      "needle_angle_deg": -129.0,
+      "reading": 0.0
+    },
+    "19:16:57": {
+      "confidence": 0.27934,
+      "needle_angle_deg": -64.407,
+      "reading": 161.0
+    },
+    "19:17:14": {
+      "confidence": 3.55281,
+      "needle_angle_deg": 64.0,
+      "reading": 93.125
+    },
+    "19:17:32": {
+      "confidence": 0.72596,
+      "needle_angle_deg": 38.956,
+      "reading": 107.802
+    },
+    "19:17:49": {
+      "confidence": 0.68481,
+      "needle_angle_deg": 94.002,
+      "reading": 73.999
+    },
+    "19:18:07": {
+      "confidence": 0.81468,
+      "needle_angle_deg": 179.739,
+      "reading": 17.508
+    },
+    "19:18:24": {
+      "confidence": 0.68308,
+      "needle_angle_deg": 92.817,
+      "reading": 74.789
+    },
+    "19:18:42": {
+      "confidence": 0.78603,
+      "needle_angle_deg": -25.507,
+      "reading": 148.534
+    },
+    "19:18:59": {
+      "confidence": 0.58734,
+      "needle_angle_deg": -15.383,
+      "reading": 142.578
+    },
+    "19:19:17": {
+      "confidence": 0.33113,
+      "needle_angle_deg": -56.929,
+      "reading": 161.0
+    },
+    "19:19:34": {
+      "confidence": 1.03914,
+      "needle_angle_deg": 37.889,
+      "reading": 108.395
+    },
+    "19:19:52": {
+      "confidence": 0.4991,
+      "needle_angle_deg": -156.857,
+      "reading": 2.857
+    },
+    "19:20:09": {
+      "confidence": 0.6903,
+      "needle_angle_deg": -161.551,
+      "reading": 5.619
+    },
+    "19:20:27": {
+      "confidence": 0.86418,
+      "needle_angle_deg": -47.116,
+      "reading": 161.0
+    },
+    "19:20:45": {
+      "confidence": 0.66483,
+      "needle_angle_deg": -169.103,
+      "reading": 10.069
+    },
+    "19:21:02": {
+      "confidence": 0.68414,
+      "needle_angle_deg": -26.907,
+      "reading": 149.357
+    },
+    "19:21:20": {
+      "confidence": 0.97146,
+      "needle_angle_deg": 37.907,
+      "reading": 108.385
+    },
+    "19:21:37": {
+      "confidence": 0.91853,
+      "needle_angle_deg": 141.212,
+      "reading": 45.328
+    },
+    "19:21:55": {
+      "confidence": 1.10014,
+      "needle_angle_deg": 142.092,
+      "reading": 44.961
+    },
+    "19:22:12": {
+      "confidence": 0.98075,
+      "needle_angle_deg": 38.852,
+      "reading": 107.86
+    },
+    "19:22:29": {
+      "confidence": 0.92534,
+      "needle_angle_deg": 142.092,
+      "reading": 44.962
+    },
+    "19:22:47": {
+      "confidence": 0.85288,
+      "needle_angle_deg": 142.093,
+      "reading": 44.961
+    },
+    "19:23:04": {
+      "confidence": 0.76966,
+      "needle_angle_deg": -70.957,
+      "reading": 161.0
+    },
+    "19:23:21": {
+      "confidence": 1.02115,
+      "needle_angle_deg": 142.106,
+      "reading": 44.956
+    },
+    "19:23:39": {
+      "confidence": 1.07997,
+      "needle_angle_deg": 37.899,
+      "reading": 108.389
+    },
+    "19:23:56": {
+      "confidence": 0.64256,
+      "needle_angle_deg": -14.526,
+      "reading": 142.074
+    },
+    "19:24:14": {
+      "confidence": 0.58569,
+      "needle_angle_deg": -10.306,
+      "reading": 139.505
+    },
+    "19:24:31": {
+      "confidence": 0.99066,
+      "needle_angle_deg": 38.862,
+      "reading": 107.855
+    },
+    "19:24:50": {
+      "confidence": 0.56874,
+      "needle_angle_deg": 39.064,
+      "reading": 107.742
+    },
+    "19:25:07": {
+      "confidence": 0.87331,
+      "needle_angle_deg": 141.133,
+      "reading": 45.361
+    },
+    "19:25:25": {
+      "confidence": 1.13742,
+      "needle_angle_deg": 37.891,
+      "reading": 108.394
+    },
+    "19:25:42": {
+      "confidence": 0.95541,
+      "needle_angle_deg": 142.104,
+      "reading": 44.957
+    },
+    "19:26:00": {
+      "confidence": 1.0869,
+      "needle_angle_deg": 142.093,
+      "reading": 44.961
+    },
+    "19:26:18": {
+      "confidence": 0.92431,
+      "needle_angle_deg": 37.885,
+      "reading": 108.397
+    },
+    "19:26:35": {
+      "confidence": 0.98867,
+      "needle_angle_deg": 142.157,
+      "reading": 44.935
+    },
+    "19:26:52": {
+      "confidence": 0.8927,
+      "needle_angle_deg": 142.117,
+      "reading": 44.951
+    },
+    "19:27:10": {
+      "confidence": 0.55041,
+      "needle_angle_deg": -42.86,
+      "reading": 160.216
+    },
+    "19:27:27": {
+      "confidence": 0.94789,
+      "needle_angle_deg": 142.086,
+      "reading": 44.964
+    },
+    "19:27:45": {
+      "confidence": 1.13435,
+      "needle_angle_deg": 37.902,
+      "reading": 108.388
+    },
+    "19:28:02": {
+      "confidence": 0.89468,
+      "needle_angle_deg": 37.877,
+      "reading": 108.402
+    },
+    "19:28:20": {
+      "confidence": 0.97475,
+      "needle_angle_deg": 142.088,
+      "reading": 44.963
+    },
+    "19:28:37": {
+      "confidence": 0.94569,
+      "needle_angle_deg": 37.904,
+      "reading": 108.387
+    },
+    "19:28:55": {
+      "confidence": 1.01586,
+      "needle_angle_deg": 142.105,
+      "reading": 44.956
+    },
+    "19:29:12": {
+      "confidence": 1.03143,
+      "needle_angle_deg": 142.094,
+      "reading": 44.961
+    },
+    "19:29:29": {
+      "confidence": 0.90092,
+      "needle_angle_deg": 37.825,
+      "reading": 108.431
+    },
+    "19:29:47": {
+      "confidence": 1.08081,
+      "needle_angle_deg": 37.912,
+      "reading": 108.382
+    },
+    "19:30:05": {
+      "confidence": 1.10212,
+      "needle_angle_deg": 37.908,
+      "reading": 108.385
+    },
+    "19:30:23": {
+      "confidence": 1.02303,
+      "needle_angle_deg": 142.104,
+      "reading": 44.957
+    },
+    "19:30:40": {
+      "confidence": 1.05036,
+      "needle_angle_deg": 142.104,
+      "reading": 44.957
+    },
+    "19:30:58": {
+      "confidence": 0.87225,
+      "needle_angle_deg": 142.103,
+      "reading": 44.957
+    },
+    "19:31:15": {
+      "confidence": 1.04153,
+      "needle_angle_deg": 142.075,
+      "reading": 44.969
+    },
+    "19:31:33": {
+      "confidence": 0.95398,
+      "needle_angle_deg": 142.139,
+      "reading": 44.942
+    },
+    "19:31:50": {
+      "confidence": 0.92191,
+      "needle_angle_deg": 20.019,
+      "reading": 118.812
+    },
+    "19:32:08": {
+      "confidence": 0.3947,
+      "needle_angle_deg": 56.984,
+      "reading": 97.51
+    },
+    "19:32:25": {
+      "confidence": 0.88316,
+      "needle_angle_deg": 99.752,
+      "reading": 70.166
+    },
+    "19:32:42": {
+      "confidence": 0.64117,
+      "needle_angle_deg": -27.1,
+      "reading": 149.47
+    },
+    "19:33:00": {
+      "confidence": 0.95619,
+      "needle_angle_deg": 37.908,
+      "reading": 108.385
+    },
+    "19:33:17": {
+      "confidence": 1.01269,
+      "needle_angle_deg": 14.075,
+      "reading": 122.617
+    },
+    "19:33:35": {
+      "confidence": 0.85056,
+      "needle_angle_deg": 52.942,
+      "reading": 100.032
+    },
+    "19:33:52": {
+      "confidence": 1.26326,
+      "needle_angle_deg": -53.535,
+      "reading": 161.0
+    },
+    "19:34:09": {
+      "confidence": 0.49303,
+      "needle_angle_deg": 173.967,
+      "reading": 22.259
+    },
+    "19:34:27": {
+      "confidence": 0.89261,
+      "needle_angle_deg": -19.068,
+      "reading": 144.746
+    },
+    "19:34:45": {
+      "confidence": 1.17595,
+      "needle_angle_deg": 143.065,
+      "reading": 44.556
+    },
+    "19:35:03": {
+      "confidence": 0.75355,
+      "needle_angle_deg": -151.802,
+      "reading": 0.0
+    },
+    "19:35:20": {
+      "confidence": 1.02506,
+      "needle_angle_deg": -48.501,
+      "reading": 161.0
+    },
+    "19:35:38": {
+      "confidence": 1.19736,
+      "needle_angle_deg": 164.029,
+      "reading": 32.285
+    },
+    "19:35:55": {
+      "confidence": 1.63428,
+      "needle_angle_deg": -17.063,
+      "reading": 143.567
+    },
+    "19:36:12": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "19:36:30": {
+      "confidence": 0.38357,
+      "needle_angle_deg": 77.454,
+      "reading": 84.716
+    },
+    "19:36:47": {
+      "confidence": 0.92528,
+      "needle_angle_deg": 38.821,
+      "reading": 107.877
+    },
+    "19:37:05": {
+      "confidence": 1.60605,
+      "needle_angle_deg": 7.001,
+      "reading": 127.333
+    },
+    "19:37:22": {
+      "confidence": 0.90667,
+      "needle_angle_deg": 36.874,
+      "reading": 108.959
+    },
+    "19:37:40": {
+      "confidence": 1.4239,
+      "needle_angle_deg": -12.071,
+      "reading": 140.63
+    },
+    "19:37:57": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "19:38:15": {
+      "confidence": 0.90839,
+      "needle_angle_deg": 154.153,
+      "reading": 39.882
+    },
+    "19:38:32": {
+      "confidence": 0.21125,
+      "needle_angle_deg": 111.561,
+      "reading": 63.199
+    },
+    "19:38:49": {
+      "confidence": 0.9943,
+      "needle_angle_deg": 37.891,
+      "reading": 108.394
+    },
+    "19:39:07": {
+      "confidence": 1.24114,
+      "needle_angle_deg": 141.101,
+      "reading": 45.375
+    },
+    "19:39:25": {
+      "confidence": 0.63635,
+      "needle_angle_deg": -19.109,
+      "reading": 144.77
+    },
+    "19:39:42": {
+      "confidence": 1.02844,
+      "needle_angle_deg": 176.119,
+      "reading": 19.921
+    },
+    "19:40:00": {
+      "confidence": 0.69917,
+      "needle_angle_deg": 166.076,
+      "reading": 30.711
+    },
+    "19:40:17": {
+      "confidence": 1.37135,
+      "needle_angle_deg": 38.885,
+      "reading": 107.842
+    },
+    "19:40:35": {
+      "confidence": 0.52336,
+      "needle_angle_deg": -0.244,
+      "reading": 132.317
+    },
+    "19:40:52": {
+      "confidence": 0.6078,
+      "needle_angle_deg": -179.336,
+      "reading": 16.891
+    },
+    "19:41:10": {
+      "confidence": 0.87641,
+      "needle_angle_deg": 162.151,
+      "reading": 33.73
+    },
+    "19:41:28": {
+      "confidence": 0.5946,
+      "needle_angle_deg": -166.152,
+      "reading": 8.325
+    },
+    "19:41:45": {
+      "confidence": 0.3189,
+      "needle_angle_deg": -117.911,
+      "reading": 0.0
+    },
+    "19:42:02": {
+      "confidence": 1.15045,
+      "needle_angle_deg": -136.122,
+      "reading": 0.0
+    },
+    "19:42:20": {
+      "confidence": 4.30628,
+      "needle_angle_deg": 19.007,
+      "reading": 119.408
+    },
+    "19:42:37": {
+      "confidence": 0.90626,
+      "needle_angle_deg": 166.134,
+      "reading": 30.666
+    },
+    "19:42:55": {
+      "confidence": 0.98236,
+      "needle_angle_deg": -118.801,
+      "reading": 0.0
+    },
+    "19:43:12": {
+      "confidence": 1.40158,
+      "needle_angle_deg": -69.997,
+      "reading": 161.0
+    },
+    "19:43:30": {
+      "confidence": 0.51064,
+      "needle_angle_deg": 127.616,
+      "reading": 51.834
+    },
+    "19:43:47": {
+      "confidence": 0.93293,
+      "needle_angle_deg": 143.089,
+      "reading": 44.546
+    },
+    "19:44:05": {
+      "confidence": 0.59521,
+      "needle_angle_deg": -129.687,
+      "reading": 0.0
+    },
+    "19:44:22": {
+      "confidence": 0.78634,
+      "needle_angle_deg": -22.321,
+      "reading": 146.66
+    },
+    "19:44:40": {
+      "confidence": 0.62505,
+      "needle_angle_deg": -179.834,
+      "reading": 17.223
+    },
+    "19:44:57": {
+      "confidence": 0.89197,
+      "needle_angle_deg": -166.423,
+      "reading": 8.484
+    },
+    "19:45:15": {
+      "confidence": 0.31039,
+      "needle_angle_deg": 102.04,
+      "reading": 68.8
+    },
+    "19:45:32": {
+      "confidence": 0.16616,
+      "needle_angle_deg": -117.0,
+      "reading": 0.0
+    },
+    "19:45:50": {
+      "confidence": 0.609,
+      "needle_angle_deg": -172.797,
+      "reading": 12.531
+    },
+    "19:46:08": {
+      "confidence": 0.4367,
+      "needle_angle_deg": 114.649,
+      "reading": 61.383
+    },
+    "19:46:25": {
+      "confidence": 0.58877,
+      "needle_angle_deg": 48.909,
+      "reading": 102.273
+    },
+    "19:46:43": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "19:47:00": {
+      "confidence": 1.0013,
+      "needle_angle_deg": 142.095,
+      "reading": 44.96
+    },
+    "19:47:18": {
+      "confidence": 1.03231,
+      "needle_angle_deg": 142.095,
+      "reading": 44.96
+    },
+    "19:47:35": {
+      "confidence": 0.81492,
+      "needle_angle_deg": 142.121,
+      "reading": 44.949
+    },
+    "19:47:53": {
+      "confidence": 0.61347,
+      "needle_angle_deg": 42.879,
+      "reading": 105.623
+    },
+    "19:48:10": {
+      "confidence": 0.77052,
+      "needle_angle_deg": 131.131,
+      "reading": 49.529
+    },
+    "19:48:28": {
+      "confidence": 0.86331,
+      "needle_angle_deg": 142.097,
+      "reading": 44.96
+    },
+    "19:48:45": {
+      "confidence": 0.53164,
+      "needle_angle_deg": -120.0,
+      "reading": 0.0
+    },
+    "19:49:03": {
+      "confidence": 0.85914,
+      "needle_angle_deg": 38.86,
+      "reading": 107.855
+    },
+    "19:49:20": {
+      "confidence": 0.86519,
+      "needle_angle_deg": 136.056,
+      "reading": 47.477
+    },
+    "19:49:37": {
+      "confidence": 0.80208,
+      "needle_angle_deg": 136.059,
+      "reading": 47.476
+    },
+    "19:49:55": {
+      "confidence": 0.77785,
+      "needle_angle_deg": 39.761,
+      "reading": 107.355
+    },
+    "19:50:13": {
+      "confidence": 1.03223,
+      "needle_angle_deg": 142.088,
+      "reading": 44.963
+    },
+    "19:50:30": {
+      "confidence": 0.55798,
+      "needle_angle_deg": 128.822,
+      "reading": 50.906
+    },
+    "19:50:48": {
+      "confidence": 0.95382,
+      "needle_angle_deg": 142.101,
+      "reading": 44.958
+    },
+    "19:51:05": {
+      "confidence": 0.79473,
+      "needle_angle_deg": 40.9,
+      "reading": 106.722
+    },
+    "19:51:23": {
+      "confidence": 0.98182,
+      "needle_angle_deg": 142.091,
+      "reading": 44.962
+    },
+    "19:51:40": {
+      "confidence": 0.77266,
+      "needle_angle_deg": 39.804,
+      "reading": 107.331
+    },
+    "19:51:58": {
+      "confidence": 1.04273,
+      "needle_angle_deg": -166.133,
+      "reading": 8.313
+    },
+    "19:52:16": {
+      "confidence": 0.38267,
+      "needle_angle_deg": -102.833,
+      "reading": 0.0
+    },
+    "19:52:33": {
+      "confidence": 0.80476,
+      "needle_angle_deg": 142.133,
+      "reading": 44.945
+    },
+    "19:52:50": {
+      "confidence": 0.51244,
+      "needle_angle_deg": -106.196,
+      "reading": 0.0
+    },
+    "19:53:08": {
+      "confidence": 0.90019,
+      "needle_angle_deg": 144.08,
+      "reading": 44.133
+    },
+    "19:53:26": {
+      "confidence": 0.80064,
+      "needle_angle_deg": 19.998,
+      "reading": 118.825
+    },
+    "19:53:43": {
+      "confidence": 0.70675,
+      "needle_angle_deg": 49.016,
+      "reading": 102.213
+    },
+    "19:54:00": {
+      "confidence": 0.77902,
+      "needle_angle_deg": 38.753,
+      "reading": 107.915
+    },
+    "19:54:18": {
+      "confidence": 0.81024,
+      "needle_angle_deg": 80.031,
+      "reading": 83.105
+    },
+    "19:54:36": {
+      "confidence": 0.73906,
+      "needle_angle_deg": 45.936,
+      "reading": 103.925
+    },
+    "19:54:53": {
+      "confidence": 1.09798,
+      "needle_angle_deg": 37.889,
+      "reading": 108.395
+    },
+    "19:55:11": {
+      "confidence": 0.71536,
+      "needle_angle_deg": 39.827,
+      "reading": 107.319
+    },
+    "19:55:28": {
+      "confidence": 0.66561,
+      "needle_angle_deg": 87.513,
+      "reading": 78.325
+    },
+    "19:55:46": {
+      "confidence": 0.88716,
+      "needle_angle_deg": 53.97,
+      "reading": 99.394
+    },
+    "19:56:03": {
+      "confidence": 1.08989,
+      "needle_angle_deg": 142.104,
+      "reading": 44.957
+    },
+    "19:56:20": {
+      "confidence": 0.96179,
+      "needle_angle_deg": 37.893,
+      "reading": 108.393
+    },
+    "19:56:38": {
+      "confidence": 0.81295,
+      "needle_angle_deg": 38.787,
+      "reading": 107.896
+    },
+    "19:56:55": {
+      "confidence": 0.12215,
+      "needle_angle_deg": 78.0,
+      "reading": 84.375
+    },
+    "19:57:12": {
+      "confidence": 0.55302,
+      "needle_angle_deg": 130.502,
+      "reading": 49.791
+    },
+    "19:57:30": {
+      "confidence": 1.13145,
+      "needle_angle_deg": 37.912,
+      "reading": 108.382
+    },
+    "19:57:48": {
+      "confidence": 0.57387,
+      "needle_angle_deg": 44.967,
+      "reading": 104.463
+    },
+    "19:58:05": {
+      "confidence": 0.56599,
+      "needle_angle_deg": 133.145,
+      "reading": 48.69
+    },
+    "19:58:23": {
+      "confidence": 0.87086,
+      "needle_angle_deg": 142.119,
+      "reading": 44.95
+    },
+    "19:58:40": {
+      "confidence": 0.62527,
+      "needle_angle_deg": 95.044,
+      "reading": 73.304
+    },
+    "19:58:58": {
+      "confidence": 0.44245,
+      "needle_angle_deg": 67.0,
+      "reading": 91.25
+    },
+    "19:59:15": {
+      "confidence": 0.85347,
+      "needle_angle_deg": 155.373,
+      "reading": 38.944
+    },
+    "19:59:33": {
+      "confidence": 0.88192,
+      "needle_angle_deg": 38.78,
+      "reading": 107.9
+    },
+    "19:59:50": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "20:00:08": {
+      "confidence": 0.8658,
+      "needle_angle_deg": 39.815,
+      "reading": 107.325
+    },
+    "20:00:26": {
+      "confidence": 0.81961,
+      "needle_angle_deg": 141.056,
+      "reading": 45.393
+    },
+    "20:00:43": {
+      "confidence": 1.1226,
+      "needle_angle_deg": 51.655,
+      "reading": 100.747
+    },
+    "20:01:01": {
+      "confidence": 1.07356,
+      "needle_angle_deg": 142.087,
+      "reading": 44.964
+    },
+    "20:01:18": {
+      "confidence": 0.84107,
+      "needle_angle_deg": 141.114,
+      "reading": 45.369
+    },
+    "20:01:36": {
+      "confidence": 0.74244,
+      "needle_angle_deg": 125.999,
+      "reading": 53.078
+    },
+    "20:01:53": {
+      "confidence": 0.76695,
+      "needle_angle_deg": 41.928,
+      "reading": 106.151
+    },
+    "20:02:11": {
+      "confidence": 0.63733,
+      "needle_angle_deg": 41.914,
+      "reading": 106.159
+    },
+    "20:02:28": {
+      "confidence": 0.79801,
+      "needle_angle_deg": 142.131,
+      "reading": 44.945
+    },
+    "20:02:46": {
+      "confidence": 1.05697,
+      "needle_angle_deg": -168.151,
+      "reading": 9.501
+    },
+    "20:03:03": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "20:03:21": {
+      "confidence": 1.1047,
+      "needle_angle_deg": -166.162,
+      "reading": 8.331
+    },
+    "20:03:38": {
+      "confidence": 0.6296,
+      "needle_angle_deg": 17.282,
+      "reading": 120.479
+    },
+    "20:03:56": {
+      "confidence": 0.86179,
+      "needle_angle_deg": 142.125,
+      "reading": 44.948
+    },
+    "20:04:13": {
+      "confidence": 0.61307,
+      "needle_angle_deg": 9.174,
+      "reading": 125.884
+    },
+    "20:04:31": {
+      "confidence": 0.75535,
+      "needle_angle_deg": 137.195,
+      "reading": 47.002
+    },
+    "20:04:48": {
+      "confidence": 0.75283,
+      "needle_angle_deg": 39.851,
+      "reading": 107.305
+    },
+    "20:05:06": {
+      "confidence": 0.79683,
+      "needle_angle_deg": 40.906,
+      "reading": 106.719
+    },
+    "20:05:24": {
+      "confidence": 0.76152,
+      "needle_angle_deg": 38.805,
+      "reading": 107.886
+    },
+    "20:05:41": {
+      "confidence": 0.78541,
+      "needle_angle_deg": 43.894,
+      "reading": 105.059
+    },
+    "20:05:59": {
+      "confidence": 1.12732,
+      "needle_angle_deg": -165.057,
+      "reading": 7.68
+    },
+    "20:06:16": {
+      "confidence": 0.94958,
+      "needle_angle_deg": 16.062,
+      "reading": 121.292
+    },
+    "20:06:33": {
+      "confidence": 0.84175,
+      "needle_angle_deg": 53.138,
+      "reading": 99.914
+    },
+    "20:06:51": {
+      "confidence": 0.81788,
+      "needle_angle_deg": 42.962,
+      "reading": 105.577
+    },
+    "20:07:09": {
+      "confidence": 0.0,
+      "needle_angle_deg": 0.0,
+      "reading": 132.143
+    },
+    "20:07:26": {
+      "confidence": 1.08338,
+      "needle_angle_deg": 37.912,
+      "reading": 108.382
+    },
+    "20:07:44": {
+      "confidence": 0.81136,
+      "needle_angle_deg": 142.118,
+      "reading": 44.951
+    },
+    "20:08:01": {
+      "confidence": 0.71373,
+      "needle_angle_deg": 40.689,
+      "reading": 106.84
+    },
+    "20:08:19": {
+      "confidence": 0.85225,
+      "needle_angle_deg": -126.95,
+      "reading": 0.0
+    },
+    "20:08:36": {
+      "confidence": 1.09083,
+      "needle_angle_deg": -164.164,
+      "reading": 7.155
+    },
+    "20:08:54": {
+      "confidence": 0.87571,
+      "needle_angle_deg": 39.802,
+      "reading": 107.332
+    },
+    "20:09:11": {
+      "confidence": 0.85229,
+      "needle_angle_deg": 39.804,
+      "reading": 107.331
+    },
+    "20:09:29": {
+      "confidence": 0.80764,
+      "needle_angle_deg": 141.129,
+      "reading": 45.363
+    },
+    "20:09:46": {
+      "confidence": 0.52773,
+      "needle_angle_deg": -29.866,
+      "reading": 151.283
+    },
+    "20:10:03": {
+      "confidence": 1.24601,
+      "needle_angle_deg": 35.951,
+      "reading": 109.472
+    },
+    "20:10:21": {
+      "confidence": 0.66972,
+      "needle_angle_deg": 39.712,
+      "reading": 107.382
+    },
+    "20:10:38": {
+      "confidence": 0.73474,
+      "needle_angle_deg": 127.206,
+      "reading": 52.149
+    },
+    "20:10:56": {
+      "confidence": 1.3874,
+      "needle_angle_deg": -2.455,
+      "reading": 133.897
+    },
+    "20:11:13": {
+      "confidence": 0.90166,
+      "needle_angle_deg": 142.096,
+      "reading": 44.96
+    },
+    "20:11:31": {
+      "confidence": 0.83476,
+      "needle_angle_deg": -0.041,
+      "reading": 132.172
+    },
+    "20:11:48": {
+      "confidence": 0.96197,
+      "needle_angle_deg": 38.861,
+      "reading": 107.855
+    },
+    "20:12:06": {
+      "confidence": 0.75969,
+      "needle_angle_deg": 39.866,
+      "reading": 107.297
+    },
+    "20:12:24": {
+      "confidence": 0.69886,
+      "needle_angle_deg": 139.053,
+      "reading": 46.228
+    },
+    "20:12:41": {
+      "confidence": 1.21047,
+      "needle_angle_deg": -15.007,
+      "reading": 142.357
+    },
+    "20:12:59": {
+      "confidence": 0.58127,
+      "needle_angle_deg": 54.882,
+      "reading": 98.824
+    },
+    "20:13:17": {
+      "confidence": 0.7587,
+      "needle_angle_deg": 39.773,
+      "reading": 107.349
+    },
+    "20:13:34": {
+      "confidence": 0.60921,
+      "needle_angle_deg": 141.19,
+      "reading": 45.337
+    },
+    "20:13:52": {
+      "confidence": 0.761,
+      "needle_angle_deg": 38.878,
+      "reading": 107.846
     }
   }
 }
