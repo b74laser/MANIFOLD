@@ -1241123,6 +1241123,11 @@
       "confidence": 0.67478,
       "needle_angle_deg": 15.437,
       "reading": 121.709
+    },
+    "22:09:19": {
+      "confidence": 0.95798,
+      "needle_angle_deg": -38.013,
+      "reading": 156.884
     }
   }
 }
