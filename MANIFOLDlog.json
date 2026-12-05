@@ -1283369,6 +1283369,11 @@
       "confidence": 1.23142,
       "needle_angle_deg": 142.087,
       "reading": 44.964
+    },
+    "09:30:30": {
+      "confidence": 0.9606,
+      "needle_angle_deg": 142.088,
+      "reading": 44.963
     }
   }
 }
