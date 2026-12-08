@@ -1325988,6 +1325988,11 @@
       "confidence": 0.89384,
       "needle_angle_deg": 37.9,
       "reading": 108.389
+    },
+    "21:20:00": {
+      "confidence": 0.9591,
+      "needle_angle_deg": 143.036,
+      "reading": 44.569
     }
   }
 }
