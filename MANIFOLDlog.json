@@ -1343700,6 +1343700,11 @@
       "confidence": 0.9662,
       "needle_angle_deg": 38.866,
       "reading": 107.852
+    },
+    "23:00:12": {
+      "confidence": 0.81358,
+      "needle_angle_deg": 141.213,
+      "reading": 45.328
     }
   }
 }
