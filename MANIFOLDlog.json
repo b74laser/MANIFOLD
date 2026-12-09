@@ -1341970,6 +1341970,11 @@
       "confidence": 1.00054,
       "needle_angle_deg": 142.095,
       "reading": 44.96
+    },
+    "20:30:00": {
+      "confidence": 0.8715,
+      "needle_angle_deg": 142.122,
+      "reading": 44.949
     }
   }
 }
