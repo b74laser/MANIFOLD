@@ -1616369,6 +1616369,11 @@
       "confidence": 0.81596,
       "needle_angle_deg": 141.141,
       "reading": 45.358
+    },
+    "20:15:20": {
+      "confidence": 0.80386,
+      "needle_angle_deg": -155.111,
+      "reading": 1.83
     }
   }
 }
