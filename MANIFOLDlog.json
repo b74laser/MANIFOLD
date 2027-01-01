@@ -1712597,5 +1712597,12 @@
       "needle_angle_deg": 142.142,
       "reading": 44.941
     }
+  },
+  "2027-01-01": {
+    "00:00:03": {
+      "confidence": 0.75165,
+      "needle_angle_deg": 141.166,
+      "reading": 45.347
+    }
   }
 }
